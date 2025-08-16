@@ -38,7 +38,7 @@ GROUP BY u.id, u.name;
 ```
 
 ## Running the Generator
-
+you can find this schema-generator.php in this folder vendor/drizzle-php/drizzle-php/tools
 ### Method 1: Command Line Arguments
 
 bash
