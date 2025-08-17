@@ -118,7 +118,9 @@ class UsersTable extends Table
         $this->isActive = new BoolColumn('is_active', $this->tableName);
         $this->createdAt = new DateTimeColumn('created_at', $this->tableName);
     }
-
+/**
+     * @return array<string, \DrizzlePHP\Column\Column>
+     */
     public function getColumns(): array
     {
         return [
